@@ -1,13 +1,10 @@
 proxies:
 - name: 🇺🇸美国1
-  type: hysteria2
+  type: mieru
   server: fanvpn.634570.xyz
-  port: 34567
+  port: 45612
+  transport: TCP
+  username: fanvpn.net
   password: fanvpn.net
-  up: 5
-  down: 5
-  sni: fanvpn.634570.xyz
-  skip-cert-verify: false
-  alpn:
-  - h3
-  udp: true
+  multiplexing: MULTIPLEXING_LOW
+  handshake-mode: HANDSHAKE_STANDARD
